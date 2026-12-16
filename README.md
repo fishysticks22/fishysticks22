@@ -30,5 +30,5 @@ not finished yet
 <a href="https://github.com/Mayumixx">Yumi</a>
 <a href="https://github.com/pachuchuri">pachuchuri</a>
 <a href="https://github.com/forgedshadows">forgedshadows</a>
+</div>
 
-</details>
