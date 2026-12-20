@@ -12,15 +12,16 @@
 </details>
 
 <details>
-<summary>dni if you </summary>
+<summary>dni if </summary>
 <br>
-not finished yet
+you’re into something weird (like fetish or smth) or you’re a weirdo</br>
+ you’re a problematic person, like darkshippers, proshippers and any of the things that are problematic (idk what to say else)
 </details>
 
 <details>
 <summary>Fandoms and interests</summary>
 <br>
-not finished yet
+Touhou Project(main), Alien 9, uhhhh wait im lazy to type it all
 </details>
 
 <details>
