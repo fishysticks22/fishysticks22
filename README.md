@@ -31,9 +31,11 @@ Touhou Project(main), Alien 9, uhhhh wait im lazy to type it all
 <a href="https://github.com/Mayumixx">Yumi</a>
 <a href="https://github.com/pachuchuri">pachuchuri</a>
 <a href="https://github.com/forgedshadows">forgedshadows</a>
+<a href="https://github.com/hoobae">harvey</a>
+<a href="https://github.com/99percentVngel">99percentVngel</a>
 </div>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&weight=400&size=24&pause=1000&color=8DACCA&center=true&vCenter=true&width=450&lines=This+two+things+are+cuties%F0%9F%A5%BA)](https://git.io/typing-svg)
 </div>
 
-ok i was goig to draw reisen and yuri but im lazy as hell so this is still wip
+ok i was goig to draw reisen and yuri(alien 9) but im lazy as hell so this is still wip
