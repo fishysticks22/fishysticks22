@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>dni if </summary>
+<summary>𝘋𝘯𝘪 𝘪𝘧…/summary>
 <br>
 you’re into something weird (like fetish or smth) or you’re a weirdo</br>
  you’re a problematic person, like darkshippers, proshippers and any of the things that are problematic (idk what to say else)</br>
@@ -22,13 +22,13 @@ don’t tryna date me im a minor😭💔 ok</br>
 </details>
 
 <details>
-<summary>Fandoms and interests</summary>
+<summary> 𝘍𝘢𝘯𝘥𝘰𝘮𝘴 𝘢𝘯𝘥 𝘪𝘯𝘵𝘦𝘳𝘦𝘴𝘵𝘴</summary>
 <br>
 Touhou Project(main), Alien 9, uhhhh wait im lazy to type it all
 </details>
 
 <details>
-<summary>Friends mentioned by</summary>
+<summary>𝘍𝘳𝘪𝘦𝘯𝘥 𝘮𝘦𝘯𝘵𝘪𝘰𝘯𝘦𝘥 𝘣𝘺</summary>
 <br>
 <a href="https://github.com/yumyon40">Hazz</a>
 <a href="https://github.com/Mayumixx">Yumi</a>
