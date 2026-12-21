@@ -39,6 +39,7 @@ Touhou Project(main), Alien 9, uhhhh wait im lazy to type it all
 <a href="https://github.com/yyamie75">kate</a>
  <a href="https://github.com/yaoidoctor">micha/mack</a>
  <img width="723" height="272" alt="IMG_0622" src="https://github.com/user-attachments/assets/cb949038-2507-4de9-a364-9b11fd2d1794" />
+ <img width="1149" height="729" alt="IMG_0627" src="https://github.com/user-attachments/assets/f9ba6417-cea3-4ead-aa47-6e5426de9a2f" />
 there’s a few ppl I don’t really know the but they’re so nice in there!!(𐭩♡ˊ͈ ꒳ ˋ͈)
 </div>
 
