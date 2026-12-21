@@ -15,7 +15,10 @@
 <summary>dni if </summary>
 <br>
 you’re into something weird (like fetish or smth) or you’re a weirdo</br>
- you’re a problematic person, like darkshippers, proshippers and any of the things that are problematic (idk what to say else)
+ you’re a problematic person, like darkshippers, proshippers and any of the things that are problematic (idk what to say else)</br>
+also you can c*h w me or hide too!!!</br>
+don’t tryna date me im a minor😭💔 ok</br>
+
 </details>
 
 <details>
