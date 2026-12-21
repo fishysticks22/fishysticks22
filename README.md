@@ -42,6 +42,7 @@ Touhou Project(main), Alien 9, uhhhh wait im lazy to type it all
  <img width="1149" height="729" alt="IMG_0627" src="https://github.com/user-attachments/assets/f9ba6417-cea3-4ead-aa47-6e5426de9a2f" />
  <img width="995" height="717" alt="IMG_9841" src="https://github.com/user-attachments/assets/0f304cfa-ef53-416c-9377-707e3b64b8d0" />
  <img width="976" height="951" alt="IMG_0638" src="https://github.com/user-attachments/assets/321eb554-9117-4ba5-9490-cfbaabf45f18" />
+ <img width="692" height="456" alt="IMG_0634" src="https://github.com/user-attachments/assets/a9affd43-e5eb-4a99-ab1a-a933ee7d518b" />
 there’s a few ppl in the first pic that i don’t really know the but they’re so nice in there!!(𐭩♡ˊ͈ ꒳ ˋ͈)
 </div>
 
