@@ -41,7 +41,8 @@ Touhou Project(main), Alien 9, uhhhh wait im lazy to type it all
  <img width="723" height="272" alt="IMG_0622" src="https://github.com/user-attachments/assets/cb949038-2507-4de9-a364-9b11fd2d1794" />
  <img width="1149" height="729" alt="IMG_0627" src="https://github.com/user-attachments/assets/f9ba6417-cea3-4ead-aa47-6e5426de9a2f" />
  <img width="995" height="717" alt="IMG_9841" src="https://github.com/user-attachments/assets/0f304cfa-ef53-416c-9377-707e3b64b8d0" />
-there’s a few ppl I don’t really know the but they’re so nice in there!!(𐭩♡ˊ͈ ꒳ ˋ͈)
+ <img width="976" height="951" alt="IMG_0638" src="https://github.com/user-attachments/assets/321eb554-9117-4ba5-9490-cfbaabf45f18" />
+there’s a few ppl in the first pic that i don’t really know the but they’re so nice in there!!(𐭩♡ˊ͈ ꒳ ˋ͈)
 </div>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&weight=400&size=24&pause=1000&color=8DACCA&center=true&vCenter=true&width=450&lines=This+two+things+are+cuties%F0%9F%A5%BA)](https://git.io/typing-svg)
