@@ -24,7 +24,7 @@ don’t tryna date me im a minor😭💔 ok</br>
 <details>
 <summary> 𝘍𝘢𝘯𝘥𝘰𝘮𝘴 𝘢𝘯𝘥 𝘪𝘯𝘵𝘦𝘳𝘦𝘴𝘵𝘴</summary>
 <br>
-Touhou Project(main), Alien 9, uhhhh wait im lazy to type it all
+Touhou Project(main), Alien 9,project moon, homestuck, alnst (kinda), madness combat, uhhhh wait im lazy to type it all
 </details>
 
 <details>
