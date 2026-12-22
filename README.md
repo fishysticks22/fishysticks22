@@ -32,7 +32,7 @@ Touhou Project(main), Alien 9,project moon, homestuck, alnst (kinda), madness co
 <br>
 <a href="https://github.com/yumyon40">Hazz</a>
 <a href="https://github.com/Mayumixx">Yumi</a>
-<a href="https://github.com/pachuchuri">pachuchuri</a>
+<a href="https://github.com/pachuchuri">Kazchuri</a>
 <a href="https://github.com/forgedshadows">forgedshadows</a>
 <a href="https://github.com/hoobae">harvey</a>
 <a href="https://github.com/99percentVngel">rarry</a>
