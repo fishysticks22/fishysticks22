@@ -47,6 +47,8 @@ Touhou Project(main), Alien 9,project moon, homestuck, alnst (kinda), madness co
 there’s a few ppl in the first pic that i don’t really know the but they’re so nice in there!!(𐭩♡ˊ͈ ꒳ ˋ͈)
 </div>
 
+<img width="1181" height="188" alt="IMG_0453" src="https://github.com/user-attachments/assets/2896e000-6d0d-4686-a338-d76a35373c36" />
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&weight=400&size=24&pause=1000&color=8DACCA&center=true&vCenter=true&width=450&lines=This+two+things+are+cuties%F0%9F%A5%BA)](https://git.io/typing-svg)
 </div>
 
