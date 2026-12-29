@@ -1,16 +1,17 @@
-
+im too lazy to do it all
 
  ## <p>ִ🪽་༘࿐𝄞𝄢℘</p></br>
 </details>
 
 <details>
-<summary>𝘋𝘯𝘪 𝘪𝘧… </summary>
-<br>
-you’re into something weird (like fetish or smth) or you’re a weirdo</br>
- you’re a problematic person, like darkshippers, proshippers and any of the things that are problematic (idk what to say else)</br>
-also you can c*h w me or hide too!!!</br>
-don’t tryna date me im a minor😭💔 ok</br>
-
+<summary>𝘋𝘯𝘪 𝘪𝘧 𝘠𝘰𝘶’𝘳𝘦… </summary>
+•a problematic person</br>
+•slurring</br>
+•do sexual joke or rape jokes</br>
+•andd don’t tryna date me im a minor😭💔 ok</br>
+𝘗𝘭𝘶𝘴 𝘣𝘺𝘪
+w2i because i often offtab😢</br>
+you can hide freely</br>
 </details>
 
 <details>
