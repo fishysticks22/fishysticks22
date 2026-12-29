@@ -1,4 +1,4 @@
-im too lazy to do it all
+im too lazy to do this🫩💔
 
  ## <p>ִ🪽་༘࿐𝄞𝄢℘</p></br>
 </details>
