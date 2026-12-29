@@ -9,7 +9,7 @@ im too lazy to do this🫩💔
 •slurring</br>
 •do sexual joke or rape jokes</br>
 •andd don’t tryna date me im a minor😭💔 ok</br>
-𝘗𝘭𝘶𝘴 𝘣𝘺𝘪
+𝘗𝘭𝘶𝘴 𝘣𝘺𝘪</br>
 w2i because i often offtab😢</br>
 you can hide freely</br>
 </details>
