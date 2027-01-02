@@ -4,14 +4,15 @@ im too lazy to do this🫩💔
 </details>
 
 <details>
-<summary>𝘋𝘯𝘪 𝘪𝘧 𝘠𝘰𝘶’𝘳𝘦… </summary>
-•a problematic person</br>
-•slurring</br>
+<summary>𝘋𝘯𝘪 𝘪𝘧 𝘠𝘰𝘶… </summary>
+•are a problematic person</br>
+•do slurring</br>
 •do sexual joke or rape jokes</br>
-•andd don’t tryna date me im a minor😭💔 ok</br>
+•ask for a date or be my girl/boyfriend ok</br>
 𝘗𝘭𝘶𝘴 𝘣𝘺𝘪</br>
 w2i because i often offtab😢</br>
-you can hide freely</br>
+you can c+h and hide freely!!</br>
+im usually a shy person so i rather you int with me first🥹</br>
 </details>
 
 <details>
