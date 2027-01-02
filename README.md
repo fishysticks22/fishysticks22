@@ -10,7 +10,7 @@ im too lazy to do this🫩💔
 •do sexual joke or rape jokes</br>
 •ask for a date or be my girl/boyfriend ok</br>
 𝘗𝘭𝘶𝘴 𝘣𝘺𝘪</br>
-w2i because i often offtab😢</br>
+w2i because i often offtab😢and i might missed messages sorry</br>
 you can c+h and hide freely!!</br>
 im usually a shy person so i rather you int with me first🥹</br>
 </details>
