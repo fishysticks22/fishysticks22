@@ -17,7 +17,7 @@ you can hide freely</br>
 <details>
 <summary> 𝘍𝘢𝘯𝘥𝘰𝘮𝘴 𝘢𝘯𝘥 𝘪𝘯𝘵𝘦𝘳𝘦𝘴𝘵𝘴</summary>
 <br>
-Touhou Project(main), Alien 9, Silver palace, project moon, yuru camp, homestuck, alnst (kinda), madness combat, k on uhhhh wait im lazy to type it all
+Touhou Project(main), Alien 9, Silver palace, yuru camp, project moon, homestuck, alnst (kinda), madness combat, k on and uhhhh wait im lazy to type it all
 </details>
 
 <details>
@@ -40,8 +40,5 @@ Touhou Project(main), Alien 9, Silver palace, project moon, yuru camp, homestuck
 there’s a few ppl in the first pic that i don’t really know the but they’re so nice in there!!(𐭩♡ˊ͈ ꒳ ˋ͈)
 </div>
 
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Darumadrop+One&weight=400&size=24&pause=1000&color=8DACCA&center=true&vCenter=true&width=450&lines=This+two+things+are+cuties%F0%9F%A5%BA)](https://git.io/typing-svg)
+<a href"https://fishysticks22.atabook.org/">新book</a>
 </div>
-
-ok i was goig to draw reisen and yuri(alien 9) but im lazy as hell so this is still wip
