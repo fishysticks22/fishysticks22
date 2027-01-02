@@ -18,7 +18,7 @@ im usually a shy person so i rather you int with me first🥹</br>
 <details>
 <summary> 𝘍𝘢𝘯𝘥𝘰𝘮𝘴 𝘢𝘯𝘥 𝘪𝘯𝘵𝘦𝘳𝘦𝘴𝘵𝘴</summary>
 <br>
-Touhou Project(main), Alien 9, Silver palace, yuru camp, project moon, homestuck, alnst (kinda), madness combat, k on and uhhhh wait im lazy to type it all
+Touhou Project(main), Alien 9, Silver palace, yuru camp, project moon, Evangelion (NGE), homestuck, alnst (kinda), madness combat, k on and uhhhh wait im lazy to type it all
 </details>
 
 <details>
